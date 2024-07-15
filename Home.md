@@ -9,7 +9,7 @@ Select any free `<port>`, for example 12345.
 The `block` directive is optional; it pauses execution until a debugger is connected, which allows extensions to be debugged at early stages of initialization)
 
 3. Open the extension script in Qt Creator
-4. Use Attach to QML Port in Qt Creator
+4. Use Debug > Start Debugging > Attach to QML Port
 
 ## QtQuick
 
